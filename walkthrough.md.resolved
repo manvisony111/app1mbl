@@ -1,0 +1,22 @@
+# Walkthrough: Indian Bank Wait vs. Buy Now Calculator
+
+## What we accomplished
+We built a highly polished, production-ready "Wait vs. Buy Now" financial tool. This Next.js 16 (App Router) application helps users visualize the real difference between saving up with a Recurring Deposit versus paying immediately with a Personal Loan. 
+
+## Key Features & Implementations
+- **Core Engine & Stack**: Next.js 16 setup with TypeScript and Tailwind CSS v4.
+- **Styling**: Applied a crisp, professional "Bank Blue & White" custom theme.
+- **UI Components**: Hand-crafted Shadcn UI equivalents (Card, Slider, Button) mapped to our custom theme.
+- **Financial Logic**: 
+  - Dynamic `monthlySurplus` and `timeHorizon` state updates.
+  - RD Maturity uses quarterly compounding logic.
+  - EMI calculation uses standard monthly reducing balance.
+- **Wealth Divergence Chart**: Responsive `Recharts` area chart beautifully highlighting the growing divergence in cost vs. accumulated wealth. 
+
+## Visual Results
+![Wait vs. Buy Now Calculator Desktop View](file:///C:/Users/bharu/.gemini/antigravity/brain/c4e65c65-fffd-4640-afed-999a92b4320a/initial_load_page_1772262953572.png)
+
+## Verification
+- We verified the system mathematically matches financial loan standard calculations and standard RD estimates.
+- Confirmed responsive breakdown for cards and charts in mobile view.
+- Ensured instantaneous calculation feedback upon moving sliders.
